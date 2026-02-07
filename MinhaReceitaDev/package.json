@@ -1,0 +1,22 @@
+{
+  "name": "minhareceitadev",
+  "version": "1.0.0",
+  "description": "Site para guardar receitas culinárias e bebidas",
+  "license": "ISC",
+  "author": "Sandro da Paixão Coelho",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "body-parser": "^2.2.2",
+    "express": "^5.2.1",
+    "express-handlebars": "^8.0.5",
+    "sequelize": "^6.37.7",
+    "sqlite3": "^5.1.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
