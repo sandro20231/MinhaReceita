@@ -1,7 +1,7 @@
 const sequelize = require('sequelize');
 const db = require('../db/connection');
 
-const Receitas = db.define({
+const Receitas = db.define('Receita', {
     titulo: {
         type: sequelize.STRING
     },
@@ -17,7 +17,7 @@ const Receitas = db.define({
     ingredientes: {
         type: sequelize.STRING
     },
-    perparo: {
+    preparo: {
         type: sequelize.STRING
     },
     tempoPreAquecimento: {
